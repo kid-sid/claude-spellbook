@@ -112,6 +112,7 @@ When you describe a task, Claude matches it against the **"When to Activate"** s
 #### AI & Agents
 | Skill | Activates when… |
 |---|---|
+| `agent-run-forensics` | Investigating what a past agent run did, reproducing a reported failure offline, or turning a failed session into a regression test |
 | `agentex` | Building ACP agents (sync/async/Temporal), working with manifests, ADK modules, or agent types |
 | `temporal` | Writing Temporal workflows, activities, signals, or debugging determinism and failure handling |
 | `general-temporal` | Building or debugging Temporal workflows in Python using the standard temporalio SDK — determinism, retries, signals, state, versioning |
