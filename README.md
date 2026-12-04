@@ -117,6 +117,7 @@ When you describe a task, Claude matches it against the **"When to Activate"** s
 | `general-temporal` | Building or debugging Temporal workflows in Python using the standard temporalio SDK — determinism, retries, signals, state, versioning |
 | `langgraph` | Building StateGraph pipelines, conditional routing, tool calling, checkpointers, or interrupts |
 | `openai-agents` | Defining agents, `@function_tool`, handoffs, streaming, guardrails, or Agentex ADK integration |
+| `kling-ai-video` | Multi-shot video storyboards, 1080p `text_to_video`/`image_to_video`, Motion Control, Omni-Reference, or Kling OAuth 2.1 MCP workflows |
 
 #### Languages & Frameworks
 | Skill | Activates when… |
